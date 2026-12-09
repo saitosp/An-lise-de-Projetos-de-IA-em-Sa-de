@@ -2,9 +2,9 @@
 
 ## Versão pública
 
-Abra o link da versão pública e descreva um problema real, com população, exame ou desfecho. Escolha o contexto de uso pretendido e marque os dados que você já tem. Clique em “Analisar com evidências atuais”.
+Abra o link da versão pública e descreva um problema real, com população, exame ou desfecho. Escolha o contexto — só o estágio da iniciativa: “Pesquisa / estudo piloto” ou “Apoio à decisão (uso clínico futuro)” — e marque os dados que você já tem. Escolha “Ordenar referências por” no formulário, acima do botão, e clique em “Analisar com evidências atuais”.
 
-Se nenhuma base responder ao vivo no seu navegador, temas frequentes usam evidências reais capturadas em 08/12/2026, com aviso na ficha.
+Se nenhuma base responder ao vivo no seu navegador, temas frequentes usam evidências reais capturadas em 08/12/2026, com aviso na ficha. Se a busca específica não encontrar evidência, o app diz isso honestamente e não gera ficha.
 
 ## Explorar por área
 
